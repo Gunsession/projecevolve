@@ -1,0 +1,25 @@
+{
+  "name": "projecevolve-cms",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ProjecEvolve Strapi CMS",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/strapi": "5.x",
+    "@strapi/plugin-users-permissions": "5.x",
+    "@strapi/plugin-i18n": "5.x",
+    "better-sqlite3": "9.4.3",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  }
+}
